@@ -41,7 +41,13 @@ Contributing in the open on [`camunda/camunda`](https://github.com/camunda/camun
 ---
 
 ### 📊 GitHub Stats
-![](https://github-readme-streak-stats.herokuapp.com/?user=pranjalg13&theme=dark&hide_border=false)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pranjalg13&show_icons=true&count_private=true&include_all_commits=true&theme=dark&hide_border=false" height="165" alt="stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pranjalg13&theme=dark&hide_border=false" height="165" alt="streak" />
+</p>
+
+### 📈 Contribution & Commit Activity
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pranjalg13&theme=react-dark&hide_border=true&area=true)](https://github.com/pranjalg13)
 
 ### ✍️ Daily Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
