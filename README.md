@@ -18,7 +18,7 @@
 Contributing in the open on [`camunda/camunda`](https://github.com/camunda/camunda) — the process orchestration platform.
 
 - 🔀 **[60+ merged pull requests](https://github.com/camunda/camunda/pulls?q=is%3Amerged+is%3Apr+author%3Apranjalg13)** in the public monorepo, spanning benchmarking, CI/CD, and reliability tooling.
-- ⚙️ Led migration of a reliability/load-testing platform to **Java + Spring Boot**, replacing rigid legacy config with parameterized setups — collapsing multiple test iterations per config change into a single run.
+- ⚙️ Led migration of a reliability platform to **Java + Spring Boot**, replacing rigid legacy config with parameterized setups — collapsing multiple test iterations per config change into a single run.
 - 🤖 Built **self-serve benchmarking workflows** letting internal teams benchmark any PR against a release baseline, with agentic (Claude) orchestration automating result comparison — cutting engineering feedback loops by ~30%.
 - 🚀 Automated **GitHub Actions CI/CD** pipelines for publishing versioned build artifacts across release branches, eliminating a manual publish step per release.
 
