@@ -1,7 +1,7 @@
 ## Hi there, I'm Pranjal Goyal <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 [![](https://visitcount.itsvg.in/api?id=pranjalg13&icon=0&color=0)](https://visitcount.itsvg.in)
 
-**Senior Software Engineer** with 4+ years building and scaling backend microservices and platform infrastructure across fintech and open source. I work on distributed systems, performance engineering, and workflow automation — mostly in Java, Go, and Python.
+**Senior Software Engineer** with 4+ years building and scaling backend microservices and platform infrastructure across fintech and open source. I work on distributed systems, performance engineering, and workflow automation mostly in Java, Go, and Python.
 
 ## 🌐 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranjal-goyal-dev) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranjalgoyal13@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://pranjalg13.github.io/portfolio/) [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@pranjalgoyal13)
