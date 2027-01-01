@@ -1,6 +1,5 @@
 ## Hi there, I'm Pranjal Goyal <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 [![](https://visitcount.itsvg.in/api?id=pranjalg13&icon=0&color=0)](https://visitcount.itsvg.in)
-
 **Senior Software Engineer** with 4+ years building and scaling backend microservices and platform infrastructure across fintech and open source. I work on distributed systems, performance engineering, and workflow automation mostly in Java, Go, and Python.
 
 ## 🌐 Connect with me
